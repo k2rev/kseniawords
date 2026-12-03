@@ -55,7 +55,7 @@ dialog{border:1px solid var(--line);padding:0;border-radius:20px;width:min(670px
 const $ = (id) => document.getElementById(id);
 const builtIn = JSON.parse($("built-in-lessons").textContent);
 const cleanPage = "<!doctype html>\n" + document.documentElement.outerHTML.replace(`<html lang="ru">`, `<html lang="ru">`);
-const storageKey = "word-orbit-lessons-v1";
+const storageKey = "word-orbit-kseniawords-lessons-v2";
 const modeButtons = [...document.querySelectorAll("[data-mode]")];
 const directionButtons = [...document.querySelectorAll("[data-direction]")];
 const state = { lessons: [], deck: [], mistakes: [], index: 0, correct: 0, mode: "translation", direction: "en-ru", answered: false };
